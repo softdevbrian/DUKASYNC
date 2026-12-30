@@ -2,10 +2,10 @@
 
 > **Built for high-throughput hardware depots, wholesale distributors, and rural delivery vans where connectivity drops mid-shift—never losing a cash sale, M-Pesa till payment, or stock audit entry.**
 
-- **Live Demo:** https://dukasync.duckdns.org
-- **Android Companion APK (`DukaSync POS`):** https://dukasync.duckdns.org/downloads/DukaSync-POS.apk *(or via the landing-page download button)*
-- **Interactive OpenAPI Docs (Swagger UI):** https://dukasync.duckdns.org/api/docs/
-- **OpenAPI Schema JSON:** https://dukasync.duckdns.org/api/schema/
+- **Live Demo:** https://dukasync.briankuria.co.ke
+- **Android Companion APK (`DukaSync POS`):** https://dukasync.briankuria.co.ke/downloads/DukaSync-POS.apk *(or via the landing-page download button)*
+- **Interactive OpenAPI Docs (Swagger UI):** https://dukasync.briankuria.co.ke/api/docs/
+- **OpenAPI Schema JSON:** https://dukasync.briankuria.co.ke/api/schema/
 
 DukaSync spans **Django 5 + DRF**, **Next.js 15 + Tailwind CSS v4**, and **Flutter 3 + SQLite** with full multi-tenant isolation, role-based branch locking, simulated Kenyan KRA eTIMS fiscal compliance, and zero-revenue-loss offline conflict reconciliation.
 
@@ -160,7 +160,7 @@ flutter pub get
 # Local Android Emulator (match port printed by dukasync.py):
 flutter run -d emulator-5554 --dart-define=API_BASE_URL=http://10.0.2.2:8000/api/v1
 # Release APK targeting live HTTPS API:
-flutter build apk --release --dart-define=API_BASE_URL=https://dukasync.duckdns.org/api/v1
+flutter build apk --release --dart-define=API_BASE_URL=https://dukasync.briankuria.co.ke/api/v1
 ```
 
 ---

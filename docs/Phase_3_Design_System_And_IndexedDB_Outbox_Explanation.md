@@ -39,7 +39,7 @@ Think of a browser web app like a physical electronic cash register on a hardwar
 * **What is `package.json`?**
   Just like `requirements.txt` in Python, `package.json` lists our JavaScript libraries: `next`, `react`, `react-dom`, `lucide-react` (sharp vector icons), `tailwindcss` v4, and `typescript`.
 * **Why `.env.local.example` points to `http://127.0.0.1:8000/api/v1`:**
-  During local development, Django runs on port `8000` and Next.js runs on port `3000`. Using an environment variable (`NEXT_PUBLIC_API_URL`) means we never hardcode `127.0.0.1:8000` inside components—when we deploy to the Oracle Cloud VM in Phase 7, we simply swap that variable to `https://dukasync.duckdns.org/api/v1`.
+  During local development, Django runs on port `8000` and Next.js runs on port `3000`. Using an environment variable (`NEXT_PUBLIC_API_URL`) means we never hardcode `127.0.0.1:8000` inside components—when we deploy to the Oracle Cloud VM in Phase 7, we simply swap that variable to `https://dukasync.briankuria.co.ke/api/v1`.
 
 ### Step 2: Defining Locked Light & Dark Design Tokens (globals.css)
 
