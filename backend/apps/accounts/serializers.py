@@ -122,7 +122,7 @@ class RegisterBusinessSerializer(serializers.Serializer):
         allow_blank=True,
         default='800100',
     )
-    seed_starter_catalog = serializers.BooleanField(required=False, default=True)
+    seed_starter_catalog = serializers.BooleanField(required=False, default=False)
 
     def validate_email(self, value: str) -> str:
         normalized = value.strip().lower()

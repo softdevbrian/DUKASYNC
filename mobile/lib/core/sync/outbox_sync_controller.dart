@@ -352,6 +352,7 @@ class OutboxSyncController extends ChangeNotifier {
     required String businessName,
     String kraPin = '',
     String branchName = 'Main Store',
+    bool seedStarterCatalog = false,
   }) async {
     _isAuthBusy = true;
     _authErrorMessage = null;
@@ -369,7 +370,7 @@ class OutboxSyncController extends ChangeNotifier {
               'business_name': businessName.trim(),
               'kra_pin': kraPin.trim(),
               'branch_name': branchName.trim().isEmpty ? 'Main Store' : branchName.trim(),
-              'seed_starter_catalog': true,
+              'seed_starter_catalog': seedStarterCatalog,
             }),
           )
           .timeout(const Duration(seconds: 12));

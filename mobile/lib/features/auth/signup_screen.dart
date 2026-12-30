@@ -29,6 +29,7 @@ class _SignupScreenState extends State<SignupScreen> {
   final TextEditingController _otpController = TextEditingController();
 
   bool _awaitingOtp = false;
+  bool _seedStarterCatalog = false;
 
   @override
   void initState() {
@@ -60,6 +61,7 @@ class _SignupScreenState extends State<SignupScreen> {
       businessName: _businessController.text,
       kraPin: _kraController.text,
       branchName: _branchController.text,
+      seedStarterCatalog: _seedStarterCatalog,
     );
     if (ok && mounted) {
       setState(() => _awaitingOtp = true);
@@ -184,6 +186,31 @@ class _SignupScreenState extends State<SignupScreen> {
                             labelText: 'KRA PIN (Optional)',
                             isDense: true,
                             border: OutlineInputBorder(),
+                          ),
+                        ),
+                        const SizedBox(height: 10),
+                        CheckboxListTile(
+                          value: _seedStarterCatalog,
+                          onChanged: (bool? v) => setState(
+                            () => _seedStarterCatalog = v ?? false,
+                          ),
+                          contentPadding: EdgeInsets.zero,
+                          dense: true,
+                          controlAffinity: ListTileControlAffinity.leading,
+                          title: Text(
+                            'Optional: Load 5 sample hardware SKUs',
+                            style: TextStyle(
+                              fontSize: 12,
+                              fontWeight: FontWeight.w600,
+                              color: tokens.textPrimary,
+                            ),
+                          ),
+                          subtitle: Text(
+                            'Leave unchecked to start with an empty inventory.',
+                            style: TextStyle(
+                              fontSize: 11,
+                              color: tokens.textSecondary,
+                            ),
                           ),
                         ),
                         const SizedBox(height: 14),

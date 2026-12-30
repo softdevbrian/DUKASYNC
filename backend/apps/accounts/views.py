@@ -281,7 +281,7 @@ class RegisterBusinessView(APIView):
                 branch_name=data.get('branch_name', '').strip(),
                 branch_location=data.get('branch_location', '').strip(),
                 mpesa_till=data.get('mpesa_till_number', '').strip(),
-                seed_starter_catalog=data.get('seed_starter_catalog', True),
+                seed_starter_catalog=data.get('seed_starter_catalog', False),
             )
             verification = EmailVerificationToken.objects.create(
                 user=user,

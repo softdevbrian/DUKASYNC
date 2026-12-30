@@ -18,7 +18,7 @@ export default function SignupPage() {
   const [kraPin, setKraPin] = useState('');
   const [branchName, setBranchName] = useState('Main Store');
   const [mpesaTill, setMpesaTill] = useState('800100');
-  const [seedStarterCatalog, setSeedStarterCatalog] = useState(true);
+  const [seedStarterCatalog, setSeedStarterCatalog] = useState(false);
 
   const [busy, setBusy] = useState(false);
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
@@ -205,7 +205,7 @@ export default function SignupPage() {
                 className="mt-0.5"
               />
               <span>
-                <strong>Include 5 starter Kenyan hardware SKUs</strong> (Cement, Paint, Electrical Cable, PPR Pipe, Steel Bar) so I can test POS checkout immediately after email verification.
+                <strong>Optional: Include 5 sample hardware SKUs</strong> (Cement, Paint, Electrical Cable, PPR Pipe, Steel Bar) to test POS checkout right away. Leave unchecked to start with an empty inventory.
               </span>
             </label>
 
