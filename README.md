@@ -23,7 +23,7 @@ DukaSync spans **Django 5 + DRF**, **Next.js 15 + Tailwind CSS v4**, and **Flutt
 - [8. Environment Variables](#8-environment-variables)
 - [9. API Surface](#9-api-surface)
 - [10. Automated Tests & Verification](#10-automated-tests--verification)
-- [11. MLH / Technical Code Review Guide](#11-mlh--technical-code-review-guide)
+- [11. Technical Code Review Guide](#11-technical-code-review-guide)
 
 ---
 
@@ -214,7 +214,7 @@ flutter test
 
 ---
 
-## 11. MLH / Technical Code Review Guide
+## 11. Technical Code Review Guide
 
 - **Deadlock-free batch sync & idempotency:** [`backend/apps/pos_sync/services.py`](backend/apps/pos_sync/services.py) (`process_outbox_batch`, `compute_vat_split`, `resolve_stock_conflict`)
 - **Simulated KRA eTIMS HMAC-SHA256 signer:** [`backend/apps/pos_sync/etims_oscu.py`](backend/apps/pos_sync/etims_oscu.py) (`sign_sale_with_etims_oscu`)
