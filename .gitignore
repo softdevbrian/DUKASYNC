@@ -1,0 +1,64 @@
+# Secrets & local configuration
+.env
+.env.*
+*.env
+!.env.example
+!*.env.example
+!backend/.env.example
+!web/.env.local.example
+backend/.env
+web/.env.local
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+key.properties
+*.bak
+*.dump
+*.sql
+
+# Python & Django
+__pycache__/
+*.py[cod]
+*$py.class
+backend/venv/
+backend/.venv/
+backend/db.sqlite3
+backend/db.sqlite3-*
+*.sqlite3
+*.db
+backend/staticfiles/
+backend/media/
+
+# Next.js / Node
+web/node_modules/
+web/.next/
+web/out/
+web/tsconfig.tsbuildinfo
+
+# Flutter & Android builds
+mobile/.dart_tool/
+mobile/build/
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
+*.apk
+*.aab
+
+# Local-only ops docs, QA notes & workspace clutter
+docs/Build_Instructions.md
+docs/DUKASYNC_E2E_QA_RUNBOOK.md
+DukaSync Deployment Explanation.md
+hosting_django_nextjs_on_same_vm_guide.md
+AGENT.md
+DUKASYNC_BUILD_GUIDE.md
+DUKASYNC_PHASE_0_DRAFT.md
+PORTFOLIO_THEMES_CATALOG.md
+Project_Themes_Styles.md
+link_guide.bat
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

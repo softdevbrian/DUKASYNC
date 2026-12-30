@@ -1,0 +1,184 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-ibm-plex-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-ibm-plex-mono), ui-monospace, SFMono-Regular, monospace;
+
+  --color-canvas: var(--token-canvas);
+  --color-surface: var(--token-surface);
+  --color-surface-elevated: var(--token-surface-elevated);
+  --color-surface-subtle: var(--token-surface-subtle);
+  --color-surface-receipt: var(--token-surface-receipt);
+  --color-surface-chassis: var(--token-surface-chassis);
+  --color-border-strong: var(--token-border-strong);
+  --color-border-subtle: var(--token-border-subtle);
+  --color-text-primary: var(--token-text-primary);
+  --color-text-secondary: var(--token-text-secondary);
+  --color-text-muted: var(--token-text-muted);
+  --color-brand-primary: var(--token-brand-primary);
+  --color-brand-primary-hover: var(--token-brand-primary-hover);
+  --color-on-brand: var(--token-on-brand);
+  --color-brand-soft: var(--token-brand-soft);
+  --color-brand-secondary: var(--token-brand-secondary);
+  --color-brand-secondary-soft: var(--token-brand-secondary-soft);
+  --color-focus-ring: var(--token-focus-ring);
+  --color-etims-signed-fg: var(--token-etims-signed-fg);
+  --color-etims-signed-bg: var(--token-etims-signed-bg);
+  --color-offline-queued-fg: var(--token-offline-queued-fg);
+  --color-offline-queued-bg: var(--token-offline-queued-bg);
+  --color-status-void-fg: var(--token-status-void-fg);
+  --color-status-void-bg: var(--token-status-void-bg);
+  --color-shadow-hard: var(--token-shadow-hard);
+  --color-selection: var(--token-selection);
+}
+
+:root {
+  color-scheme: light;
+  --token-canvas: #EBEAE4;
+  --token-surface: #FFFFFF;
+  --token-surface-elevated: #F7F6F2;
+  --token-surface-subtle: #DFDDD4;
+  --token-surface-receipt: #FAF8F2;
+  --token-surface-chassis: #121214;
+  --token-border-strong: #18181B;
+  --token-border-subtle: #C8C5B8;
+  --token-text-primary: #09090B;
+  --token-text-secondary: #3F3F46;
+  --token-text-muted: #63636B;
+  --token-brand-primary: #F59E0B;
+  --token-brand-primary-hover: #D97706;
+  --token-on-brand: #09090B;
+  --token-brand-soft: #FEF3C7;
+  --token-brand-secondary: #2563EB;
+  --token-brand-secondary-soft: #DBEAFE;
+  --token-focus-ring: #2563EB;
+  --token-etims-signed-fg: #16A34A;
+  --token-etims-signed-bg: #DCFCE7;
+  --token-offline-queued-fg: #EA580C;
+  --token-offline-queued-bg: #FFEDD5;
+  --token-status-void-fg: #DC2626;
+  --token-status-void-bg: #FEE2E2;
+  --token-shadow-hard: #18181B;
+  --token-selection: #FDE68A;
+}
+
+.dark {
+  color-scheme: dark;
+  --token-canvas: #101012;
+  --token-surface: #18181B;
+  --token-surface-elevated: #222226;
+  --token-surface-subtle: #141417;
+  --token-surface-receipt: #1E1E22;
+  --token-surface-chassis: #09090B;
+  --token-border-strong: #52525B;
+  --token-border-subtle: #2E2E34;
+  --token-text-primary: #F4F4F0;
+  --token-text-secondary: #B4B4AE;
+  --token-text-muted: #8A8A84;
+  --token-brand-primary: #FBBF24;
+  --token-brand-primary-hover: #F59E0B;
+  --token-on-brand: #09090B;
+  --token-brand-soft: #3B2806;
+  --token-brand-secondary: #60A5FA;
+  --token-brand-secondary-soft: #172554;
+  --token-focus-ring: #FBBF24;
+  --token-etims-signed-fg: #4ADE80;
+  --token-etims-signed-bg: #052E16;
+  --token-offline-queued-fg: #FB923C;
+  --token-offline-queued-bg: #431407;
+  --token-status-void-fg: #F87171;
+  --token-status-void-bg: #450A0A;
+  --token-shadow-hard: #000000;
+  --token-selection: #78350F;
+}
+
+::selection {
+  background-color: var(--token-selection);
+  color: var(--token-text-primary);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html,
+body {
+  background-color: var(--token-canvas);
+  color: var(--token-text-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Strict numeric discipline for KSh, SKUs, M-Pesa TransIDs, CU serials & UUIDv7 */
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Neo-Brutalist Industrial Mechanical Keycap Geometry */
+.keycap-card {
+  border: 1.5px solid var(--token-border-strong);
+  border-radius: 4px;
+  box-shadow: 2px 2px 0px var(--token-shadow-hard);
+}
+
+.dark .keycap-card {
+  box-shadow: 2px 2px 0px #000000, inset 0 1px 0 0 rgba(255, 255, 255, 0.08);
+}
+
+.keycap-btn {
+  border: 1.5px solid var(--token-border-strong);
+  border-radius: 4px;
+  box-shadow: 2px 2px 0px var(--token-shadow-hard);
+  transition: transform 80ms cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 80ms cubic-bezier(0.2, 0.8, 0.2, 1), background-color 120ms ease;
+}
+
+.dark .keycap-btn {
+  box-shadow: 2px 2px 0px #000000, inset 0 1px 0 0 rgba(255, 255, 255, 0.08);
+}
+
+.keycap-btn:hover:not(:disabled) {
+  transform: translate(-0.5px, -0.5px);
+}
+
+.keycap-btn:active:not(:disabled) {
+  transform: translate(1px, 1px);
+  box-shadow: 1px 1px 0px var(--token-shadow-hard);
+}
+
+.keycap-btn:focus-visible,
+input:focus-visible,
+select:focus-visible,
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--token-focus-ring);
+  outline-offset: 2px;
+}
+
+/* Perforated 6px Zigzag Thermal Receipt Edges */
+.receipt-zigzag-top {
+  height: 7px;
+  width: 100%;
+  background: linear-gradient(-45deg, var(--token-surface-receipt) 5px, transparent 0),
+    linear-gradient(45deg, var(--token-surface-receipt) 5px, transparent 0);
+  background-size: 10px 7px;
+  background-repeat: repeat-x;
+}
+
+.receipt-zigzag-bottom {
+  height: 7px;
+  width: 100%;
+  background: linear-gradient(-135deg, var(--token-surface-receipt) 5px, transparent 0),
+    linear-gradient(135deg, var(--token-surface-receipt) 5px, transparent 0);
+  background-size: 10px 7px;
+  background-repeat: repeat-x;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .keycap-btn {
+    transition: none;
+  }
+}
